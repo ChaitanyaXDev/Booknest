@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover your next favourite read at BookNest. Explore fiction, non-fiction, classics and more.">
+  <title>BookNest — Find Your Next Chapter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little escape is waiting on every shelf. <a href="#catalogue">Explore books <span>↗</span></a></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="BookNest home"><span class="brand-mark">B</span><span>book<span class="brand-light">nest</span><small>BOOKS • STORIES • IDEAS</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a><a href="#catalogue">Browse books</a><a href="#about">Our story</a><a href="#visit">Visit us</a>
+      <a class="nav-cta" href="#contact">Get in touch <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> YOUR NEIGHBOURHOOD BOOKSHOP</p>
+        <h1>Every book<br>opens a <em>new world.</em></h1>
+        <p class="hero-description">From page-turning fiction to ideas that stay with you, find a story worth getting lost in.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#catalogue">Explore the collection <span>↗</span></a><a class="text-link" href="#about">Get to know us <span>→</span></a></div>
+        <div class="hero-note"><div class="avatar-stack"><span>✦</span><span>✧</span><span>❋</span></div><p><strong>For curious minds</strong><br>and lifelong readers.</p></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="book book-back"><span>THE ART OF<br>SLOW LIVING</span><small>NOTES FOR A MINDFUL LIFE</small></div>
+        <div class="book book-mid"><span>THE<br>GREAT<br>GATSBY</span><small>F. SCOTT FITZGERALD</small></div>
+        <div class="book book-front"><span>THE<br>SECRET<br>GARDEN</span><small>FRANCES HODGSON BURNETT</small></div>
+        <div class="plant">✳</div><div class="art-sticker">READ<br>MORE<br>WORRY<br>LESS.</div>
+        <p class="art-caption">A good book is a good place to begin.</p>
+      </div>
+      <div class="hero-bottom"><span>01 / A WORLD OF STORIES</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="intro-strip">
+      <p>GOOD BOOKS. GOOD DAYS. GOOD COMPANY.</p><span>✳</span><p>YOUR NEXT CHAPTER STARTS HERE.</p><span>✳</span><p>MADE FOR THE LOVE OF READING.</p>
+    </section>
+
+    <section class="section catalogue" id="catalogue">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE BOOKSHELF</p><h2>Find your next <em>favourite.</em></h2></div>
+        <p class="section-aside">A handpicked mix of stories, knowledge<br>and inspiration for every kind of reader.</p>
+      </div>
+      <div class="catalogue-tools">
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All books <span>08</span></button>
+          <button class="filter" data-category="Fiction">Fiction</button>
+          <button class="filter" data-category="Self-growth">Self-growth</button>
+          <button class="filter" data-category="Classics">Classics</button>
+          <button class="filter" data-category="Business">Business</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="bookSearch" type="search" placeholder="Search a book or author..." aria-label="Search books"></label>
+      </div>
+      <div class="book-grid" id="bookGrid" aria-live="polite"></div>
+      <p class="catalogue-foot">Looking for something specific? <a href="#contact">Ask us to find it for you ↗</a></p>
+    </section>
+
+    <section class="promo">
+      <div class="promo-spark">✳</div><div><p class="eyebrow">A NOTE FOR BOOK LOVERS</p><h2>One more chapter.<br><em>Always one more.</em></h2></div>
+      <p class="promo-text">The best kind of plans involve a cosy corner, a warm cup of tea, and a book you can't put down.</p>
+      <a class="button button-light" href="#visit">Come say hello <span>↗</span></a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-image"><div class="shelf-art"><span>BOOKS</span><span>ARE</span><span>MAGIC.</span><i>✳</i></div><p>EST. WITH A LOVE FOR STORIES</p></div>
+      <div class="about-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>More than a shop.<br><em>A place to belong.</em></h2><p>BookNest is built around a simple belief: the right book can find you at just the right time. We're here to help you discover new authors, revisit old favourites, and leave with a story you'll want to share.</p><p>Whether you're a curious first-time reader or someone with a bookshelf that's already overflowing, there's always room for one more.</p><a class="text-link" href="#contact">We'd love to hear from you <span>→</span></a></div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div><p class="eyebrow">YOUR NEXT STOP</p><h2>Drop by.<br><em>Stay a while.</em></h2><p>Come browse the shelves, ask for a recommendation, or simply talk books with us.</p><a class="button button-dark" href="#contact">Plan your visit <span>↗</span></a></div>
+      <div class="visit-card"><div class="visit-icon">⌂</div><h3>Find our bookshop</h3><p>YOUR BOOKISH CORNER</p><div class="visit-line"></div><p><strong>Address</strong><br><span id="addressText">Add your shop address here</span></p><p><strong>Opening hours</strong><br>Mon – Sat · 10:00 AM – 8:00 PM</p><a href="#contact">Get directions / ask us <span>↗</span></a></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div><p class="eyebrow">LET'S TALK BOOKS</p><h2>Have a book<br>in <em>mind?</em></h2><p>Tell us what you're looking for. We'll help you check availability or find your next read.</p><div class="contact-details"><span>✉ hello@booknest.in</span><span>☏ +91 00000 00000</span></div></div>
+      <form class="enquiry-form" id="enquiryForm">
+        <label>Your name<input name="name" required placeholder="What should we call you?"></label>
+        <label>Your phone number<input name="phone" type="tel" required placeholder="+91"></label>
+        <label>What are you looking for?<textarea name="message" required rows="4" placeholder="Book title, author, genre or just say hello..."></textarea></label>
+        <button class="button button-dark" type="submit">Send enquiry on WhatsApp <span>↗</span></button>
+        <small>We'll open WhatsApp with your message ready to send.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand brand-footer" href="#"><span class="brand-mark">B</span><span>book<span class="brand-light">nest</span><small>BOOKS • STORIES • IDEAS</small></span></a><p>Keep turning pages. Keep finding wonder.</p><span>© <span id="year"></span> BookNest. Made for readers.</span></footer>
+  <a class="whatsapp-float" id="whatsappFloat" href="#" aria-label="Chat on WhatsApp">☏</a>
+  <script src="script.js"></script>
+</body>
+</html>
